@@ -1,0 +1,1 @@
+ALTER TABLE `geofences` MODIFY COLUMN `type` enum('safe','caution','red','restricted') NOT NULL;

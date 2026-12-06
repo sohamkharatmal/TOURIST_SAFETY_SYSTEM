@@ -1,0 +1,69 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1787222476570,
+      "tag": "0000_yielding_polaris",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1787222756231,
+      "tag": "0001_rainy_wendell_rand",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1787223897739,
+      "tag": "0002_grey_lord_hawal",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1787239407674,
+      "tag": "0003_outstanding_ezekiel_stane",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1787413409723,
+      "tag": "0004_military_the_twelve",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1787462690886,
+      "tag": "0005_broad_the_spike",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "5",
+      "when": 1787471461961,
+      "tag": "0006_motionless_infant_terrible",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "5",
+      "when": 1787473402168,
+      "tag": "0007_spicy_the_order",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "5",
+      "when": 1787564989033,
+      "tag": "0008_superb_killraven",
+      "breakpoints": true
+    }
+  ]
+}

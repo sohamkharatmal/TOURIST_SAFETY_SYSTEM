@@ -1,0 +1,266 @@
+# Project TODO
+
+- [x] Define relational data models for tourist profiles, emergency contacts, geofences, GPS positions, SOS events, dispatches, notifications, journeys, and E-FIR reports.
+- [x] Apply database migration for all Smart Tourist Safety System records.
+- [x] Implement role-aware protected procedures and single-entry role routing.
+- [x] Implement encrypted-style blockchain identity record creation and immutable visit history presentation.
+- [x] Implement live GPS position capture, persistence, and no-refresh Authority monitoring updates.
+- [x] Implement geofence entry and exit detection with tourist and authority event alerts.
+- [x] Implement SOS trigger with audible browser siren, alert persistence, authority owner notification, emergency-contact notification records, and rescue-dispatch workflow.
+- [x] Implement structured LLM risk advisory generation with safety score, weather risk, crowd risk, and threat level.
+- [x] Build the responsive single login/entry screen and Tourist Dashboard.
+- [x] Build the Tourist live map, journey planner, emergency contacts, permissions, language settings, offline-map save state, and E-FIR form.
+- [x] Build the responsive Authority Dashboard with SOS queue, live monitoring, rescue approval, zone editor, E-FIR review, and operational metrics.
+- [x] Add professional visual system, accessible interactions, and reduced-motion-aware animations.
+- [x] Write and run server contract tests for SOS, geofence, routing, and risk intelligence.
+- [x] Verify responsive UI, geolocation flow, dashboard coordination, and production build.
+- [x] Save a final validated project version and provide configuration notes for live emergency-contact email delivery.
+- [x] Keep external emergency-contact email delivery disabled and configuration-ready until valid transactional email credentials are provided.
+- [x] Record visit-history events into the append-only identity ledger and present the immutable history timeline.
+- [x] Deliver live GPS, geofence, and SOS changes to the Authority Dashboard without a page reload.
+- [x] Notify authority users as well as tourists when a geofence entry or exit event occurs.
+- [x] Build the browser SOS siren interaction and emergency-contact notification record handling.
+- [x] Implement a working Authority route so the single login flow opens a portal for either role.
+- [x] Save an offline location-and-zone map packet locally and add a map/geolocation access fallback state.
+- [x] Complete automated verification of reduced-motion behavior and keyboard-accessible core controls.
+- [x] Verify live geolocation permission-granted and permission-denied states, including map fallback behavior.
+- [x] Configure Framer Motion to respect the operating-system reduced-motion preference across portal transitions and dialogs.
+- [x] Add keyboard-safe modal behavior and complete a focused keyboard verification pass for core portal controls.
+- [x] Apply a shared operating-system reduced-motion policy to portal transitions and dialogs.
+- [x] Add keyboard-safe dialog focus, Escape handling, backdrop dismissal, and accessible close controls.
+- [x] Add clear in-project instructions for enabling transactional SOS email delivery with Resend while keeping it disabled by default.
+- [x] Add verifiable coverage that the shared Framer Motion configuration uses the operating-system motion preference.
+- [x] Add verifiable Tourist map-fallback coverage for geolocation-denied and offline-packet states.
+- [x] Add keyboard verification for the semantic Tourist SOS and shared portal navigation controls.
+- [x] Ensure Tourist location and risk queries always return a defined value when no records exist.
+- [x] Prevent duplicate Google Maps JavaScript API script loading across simultaneous dashboard maps.
+- [x] Guard map creation until a mounted container is available and clean up map lifecycles safely.
+- [x] Add regression tests for empty Tourist query results and shared map-loader behavior.
+- [x] Verify Tourist and Authority views open without query or Google Maps console errors.
+- [x] Add explicit rendered regression coverage for map container availability and cancellation on unmount.
+- [x] Verify the graceful map fallback path is quiet and informative when the Maps API cannot load.
+- [x] Re-open authenticated Tourist and Authority dashboards after repair and confirm no new query or Maps console errors.
+- [x] Add a rendered test proving the visible live-map fallback explains that monitoring remains available when Maps cannot load.
+- [x] Display the tourist’s live coordinate on a Google Static Maps fallback when the interactive map script cannot load.
+- [x] Inspect and correct the Vite HMR WebSocket configuration for the managed preview domain.
+- [x] Restart and verify the Authority preview connects without a Vite WebSocket console error.
+- [x] Inspect fresh signed-in Tourist and Authority sessions for query and Google Maps console errors.
+- [x] Fix the Google Static Maps proxy/image request so a coordinate-centered static map renders on interactive-map failure.
+- [x] Add live-preview verification that the Static Maps image appears, retaining the coordinate grid only as a secondary backup.
+- [x] Verify the same-origin Static Maps relay returns a valid image response for a live Authority coordinate.
+- [x] Make essential Tourist Dashboard safety functions directly accessible and visibly organized for the traveler.
+- [x] Strengthen Authority Portal visibility of a Tourist’s live GPS position, status, and last-update time without a refresh.
+- [x] Validate the updated Tourist-to-Authority live safety workflow with automated tests and authenticated preview checks.
+- [x] Polish the connected Tourist and Authority dashboard experience with clear safety-state feedback and refined responsive motion.
+- [x] Verify all implemented traveler and responder workflows remain accessible, connected, and operational in the final preview.
+- [x] Re-open an authenticated Authority session and verify the live monitoring panel shows tourist GPS status and last-update UI without query, Maps, or console errors.
+- [x] Verify a Tourist location or SOS-related update is reflected in the Authority dashboard during an authenticated live-preview check.
+- [x] Ensure Authority live monitoring identifies tracked travelers through verified tourist profiles, independently of the account’s current dashboard role.
+- [x] Run a final authenticated Tourist preview pass for journey planning, identity, emergency contacts, E-FIR, permissions/offline packet, and SOS entry controls.
+- [x] Run a final authenticated Authority preview pass for the SOS queue, live-tourist panel, geofence editor, E-FIR review, and dispatch/review controls.
+- [x] Re-open the authenticated Tourist verified identity workspace and capture final preview evidence for the immutable identity record.
+- [x] Verify the published single-entry login routes Tourist users to the Tourist Dashboard and Authority users to the Authority Dashboard by account role.
+- [x] Verify the published Tourist and Authority dashboards retain live GPS, SOS siren entry, key safety actions, and responsive motion after role-based entry.
+- [x] Confirm the published release retains managed secure sign-in and account-role routing rather than introducing local ID/password storage.
+- [x] Capture an authenticated published-site Tourist sign-in landing on the Tourist Dashboard.
+- [x] Capture an authenticated published-site Authority sign-in landing on the Authority Dashboard.
+- [x] Check published Tourist and Authority dashboards for live GPS/map state, SOS entry controls, essential safety actions, and reduced-motion-aware animation behavior.
+- [x] Complete the published Tourist landing validation after role switch, then restore the authenticated test account to its original Authority role.
+- [x] Open and safely cancel the published Tourist SOS confirmation to verify emergency-entry safeguards without dispatching an alert.
+- [x] Capture published post-login reduced-motion evidence for Tourist and Authority portal transitions or dialogs.
+- [x] Capture direct published-browser dialog open-and-dismiss evidence in the Authority Portal alongside the completed Tourist SOS dialog check.
+- [x] Repeat published Tourist and Authority dialog checks with reduced-motion preference enabled, recording the observed behavior before release.
+- [x] Add a shared accessible motion-preference control so travelers and authorities can explicitly reduce non-essential portal animations.
+- [x] Verify the new motion-preference control on both published portals, including protected dialog open-and-dismiss behavior.
+- [x] Inspect the published Authority dashboard console after reload and record query, map, client, and third-party telemetry results.
+- [x] Inspect the published Tourist dashboard console after reload and record query, map, client, and third-party telemetry results.
+- [x] Enable Motion reduced on the published Tourist portal and safely open and dismiss its SOS confirmation without dispatching an alert.
+- [x] Confirm the published Tourist motion preference persists after a fresh sign-in before final release.
+- [x] Expand the Tourist profile card with verified identity, blockchain ID, medical history, blood group, allergies, and SMS verification status.
+- [x] Add journey inputs for travel date, start point, destination, weather-aware safety guidance, and AI safest-path recommendations.
+- [x] Present red, restricted, caution, and safe-zone geofence states clearly in the Tourist Dashboard and retain Authority visibility.
+- [x] Surface permission controls, multilingual preferences, offline maps, emergency contacts, helpline directory, SOS siren, and E-FIR entry in the Tourist safety workspace.
+- [x] Validate expanded Tourist Dashboard safety data and workflows remain connected to Authority monitoring and incident response.
+- [x] Replace live SMS setup with a clearly labeled Tourist Dashboard demo phone-verification interface using code 12345, without changing secure login behavior.
+- [x] Add and visibly render a distinct caution geofence state in the Tourist UI alongside safe, red, and restricted states.
+- [x] Verify every requested Tourist safety workspace is reachable after the expansion, including permissions, language, offline map, contacts, helplines, SOS, and E-FIR.
+- [x] Run and document a fresh authenticated Tourist-to-Authority hand-off after the expanded profile and journey work, covering GPS, geofence, and SOS contracts.
+- [x] Create and observe a controlled Tourist GPS sample, geofence event, and SOS alert under the approved validation scope.
+- [x] Verify the controlled event appears in the Authority queue and live-monitoring context, then restore the validation account’s Authority role.
+- [x] Record the controlled validation result and update the release checkpoint.
+- [x] Update the Authority geofence editor and zone displays to explicitly author and present caution zones.
+- [x] Add explicit regression coverage for Authority caution-geofence authoring and display contracts.
+- [x] Finish Tourist caution-zone presentation with a journey-briefing caution badge.
+- [x] Verify a caution geofence is visible and correctly classified in both Tourist and Authority dashboards after Authority-side creation or loading.
+- [x] Confirm the provisioned non-owner Tourist identity reaches the published `/tourist` dashboard after secure sign-in.
+- [x] Capture direct published URL or rendered-page evidence that the Tourist test account accesses the Tourist Dashboard.
+- [x] Assign a non-owner identity to the Tourist role, since the project owner identity is restored to Authority on secure sign-in.
+- [x] Investigate and improve the Tourist AI safety-scan unavailable fallback so the state is actionable and clearly explained.
+- [x] Enable secure Tourist verified-identity and medical-profile editing from the dashboard.
+- [x] Add a live Tourist safety-update notification bar with accessible acknowledgement behavior.
+- [x] Add regression coverage for the updated Tourist safety workspace.
+- [x] Validate the editable identity/safety dialog and live update notification bar on the published Tourist dashboard.
+- [x] Directly trigger or observe the published Tourist AI risk-assessment failure state and capture rendered evidence of the toast-free inline conservative guidance and retry action.
+- [x] Stop the repeated Tourist AI safety-scan unavailable toast and replace it with a stable inline fallback state.
+- [x] Add a rendered Tourist Dashboard regression that simulates an AI safety-scan failure and proves inline fallback guidance and retry appear without a toast.
+- [x] Audit all SafeVoyage AI, notification, GPS, geofence, SOS, identity, journey, contact, E-FIR, and offline-map capabilities for availability and configuration requirements.
+- [x] Enable all built-in AI and in-app notification workflows that do not require third-party credentials.
+- [x] Preserve clearly labelled demo phone verification with code 12345 and keep external emergency-contact email delivery disabled by user choice.
+- [x] Save a published activation-status checkpoint containing the AI, notification, demo-verification, and external-email status audit.
+- [x] Assess Render compatibility for the SafeVoyage full-stack application and its managed integrations.
+- [x] Prepare Render deployment guidance, including environment variables, database, OAuth, and static asset considerations.
+- [x] Defer the GitHub access and target-repository verification at the user’s request; no repository changes were made.
+- [x] Defer the SafeVoyage private GitHub export at the user’s request; no secrets or project files were pushed externally.
+- [x] Review the supplied visual reference and current SafeVoyage screens to establish the redesign direction.
+- [x] Create a refined mountain-hiking cover visual and elegant role-aware landing experience.
+- [x] Improve role-aware Tourist and Authority entry and document the secure account-based portal-switching behavior without weakening authorization.
+- [x] Redesign the Tourist dashboard presentation with a distinctive, mobile-first traveler safety interface while retaining every live safety workflow.
+- [x] Complete the Authority dashboard-specific command-centre design refinement while retaining every live safety workflow.
+- [x] Validate the redesigned system across desktop, tablet, and mobile, including GPS, SOS, geofencing, notifications, AI, and role-connected workflows.
+- [x] Perform and document a final human-crafted product-design QA pass covering copy, hierarchy, motion, and visual consistency.
+- [x] Record explicit post-redesign Tourist and Authority validation at desktop, tablet, and phone viewports, including role entry, GPS, SOS, geofence, notification, and AI presentation evidence.
+- [x] Capture redesigned Tourist dashboard evidence at desktop, tablet, and phone viewport sizes.
+- [x] Capture redesigned Authority dashboard evidence at desktop, tablet, and phone viewport sizes.
+- [x] Record a focused post-redesign interaction validation for secure account switching and protected SOS/geofence controls.
+- [x] Audit the current Manus OAuth-only entry flow and existing account/profile schema for a safe registration migration.
+- [x] Design a distinct, accessible SafeVoyage sign-in experience with clear Tourist, Authority, and Tourist-registration paths.
+- [x] Add a secure Tourist registration workflow for name, traveler handle, phone number, address, medical history, allergies, blood group, preferred language, and emergency contact details.
+- [x] Implement an OTP verification flow with explicit demo-versus-provider-backed behavior and without weakening dashboard authorization.
+- [x] Preserve managed sign-in and server-side role routing rather than introduce local password storage; this was the approved secure approach.
+- [x] Replace the existing account-switching guidance with an intentional switch-account flow that returns to the redesigned sign-in entry.
+- [x] Apply a distinctive, human-crafted login visual system and restrained reduced-motion-aware animations across the entry experience.
+- [x] Validate registration, demo OTP, role protection, responsive login UI, and preservation of GPS/SOS/geofence safety workflows.
+- [x] Preserve managed secure sign-in for authentication while using Tourist registration to collect and persist safety-profile details after identity verification.
+- [x] Use the clearly labelled demo OTP code 12345 for registration verification until the user elects to configure a real SMS provider.
+- [x] Add explicit reduced-motion handling and regression coverage for Home and TouristRegistration entry animations.
+- [x] Perform and document the test-harness Tourist registration submission using demo OTP 12345, including the server persistence contract and handoff to the Tourist dashboard.
+- [x] Define the final presentation criteria for the immersive SafeVoyage cover, including safety readability and mobile behaviour.
+- [x] Create and prepare an original 3D mountain-climber visual for the SafeVoyage cover.
+- [x] Implement a layered, presentation-ready cover composition with a refined colour system and purposeful 3D depth cues.
+- [x] Add restrained, reduced-motion-aware cover animations that support rather than distract from sign-in and safety actions.
+- [x] Validate the immersive cover on desktop and phone viewports, including reduced-motion behavior and the production build.
+- [x] Audit the published cover for visible animation, colour depth, and interaction-feedback gaps.
+- [x] Add more prominent but accessible animated scene layers, entry-card interaction feedback, and colour accents.
+- [x] Verify the enhanced cover at desktop and phone sizes with an explicit reduced-motion alternative.
+- [x] Audit the Tourist and Authority dashboards, shared navigation, maps, SOS, notifications, forms, and empty states for visual-quality gaps.
+- [x] Establish a cohesive product-wide design system for typography, colour, status signals, spacing, surfaces, and restrained motion.
+- [x] Redesign the Tourist Dashboard into a distinctive traveler safety workspace without changing live GPS, SOS, AI, or geofence behavior.
+- [x] Redesign the Authority Dashboard into a more legible, high-contrast safety command centre without changing monitoring, dispatch, or zone controls.
+- [x] Refine shared maps, SOS controls, safety notifications, forms, and responsive interaction states across all product routes.
+- [x] Validate the full interface redesign across desktop, tablet, and phone with preserved safety workflows and reduced-motion behavior.
+- [x] Bring high-priority SafeVoyage features higher in the visible layout while preserving clear hierarchy.
+- [x] Refine responsive page padding, vertical rhythm, and scroll comfort across phone, tablet, and laptop layouts.
+- [x] Validate the updated page flow and scrolling at phone, tablet, and laptop breakpoints.
+- [x] Move the Tourist live map and SOS control into the immediate top safety workspace with responsive priority.
+- [x] Make the signed-in traveler name open the complete protected safety profile.
+- [x] Provide a protected incident-response reporting area with text and image, video, or audio evidence support.
+- [x] Show a feasible start-to-destination route in the Tourist journey flow.
+- [x] Add Authority E-FIR local-police contact guidance and an SOS document print action containing relevant traveler details.
+- [x] Apply a readable dark-green text treatment across appropriate light user-interface surfaces without reducing emergency status contrast.
+- [x] Add tests and validate the expanded Tourist and Authority safety workflows across responsive breakpoints.
+- [x] Deferred at user request: analyse the supplied SIH presentation reference and consolidate accurate SafeVoyage implementation evidence.
+- [x] Deferred at user request: prepare an SIH-ready narrative covering the problem, solution, uniqueness, architecture, workflows, APIs, tools, libraries, and impact.
+- [x] Deferred at user request: create and review a PowerPoint deck that uses the supplied reference as a presentation guide.
+- [x] Synchronise the SafeVoyage project to the latest shared version and verify the published site.
+- [x] Make shared portal sidebar labels consistently dark and readable on light navigation surfaces.
+- [x] Add a distinct coloured enclosure for the currently active Tourist or Authority navigation section.
+- [x] Validate sidebar readability and active states on desktop and phone layouts.
+- [x] Diagnose the Tourist risk-assessment database insert failure for authenticated users.
+- [x] Repair the risk-assessment persistence contract or schema without losing existing safety data.
+- [x] Add regression coverage and validate the repaired AI risk-assessment workflow.
+- [x] Remove the blank upper area above the Tourist workspace and align its first content row with the sidebar start.
+- [x] Place the Tourist live map at the top left, SOS immediately beside it, and the risk score directly below SOS.
+- [x] Validate the repaired top safety workspace at desktop and phone breakpoints.
+- [x] Remove the remaining shell-level blank band above the Tourist workspace.
+- [x] Start the Tourist content at the sidebar top with the greeting, then map–SOS–risk, then feature cards.
+- [x] Validate the exact first-screen order and alignment through the rendered dashboard regression and desktop/phone route checks; the automated preview session is signed out, so those captures show the protected sign-in gate rather than Tourist content.
+- [x] Add a scrollable Verified Identity details area with a clear personal-details editing path.
+- [x] Organize the Tourist incident section into separate E-FIR and calamity-report actions.
+- [x] Add regression coverage and responsive validation for the updated identity and incident workflows; signed-in preview requires a renewed browser session, while focused component tests, full regression, build, and protected desktop/phone route checks passed.
+- [x] Correct the remaining signed-in Tourist page alignment by removing conflicting Tourist width/offset overrides and consolidating the identity content into one aligned column.
+- [x] Add and verify an explicit Save personal details action in the identity editing workflow.
+- [x] Validate the corrected profile-save behavior through a filled-field regression, 77 passing tests, and a production build; desktop and phone preview sessions remain signed out because their JWT has expired.
+- [x] Remove the screenshot-confirmed desktop blank band above the Tourist greeting by replacing the animated overview wrapper and resetting Tourist desktop content geometry.
+- [x] Anchor the Tourist greeting and top safety row directly below the top edge beside the sidebar.
+- [x] Verify the corrected first-screen structure with the greeting → map → SOS → risk → updates → features regression, 77 passing tests, and a production build; automated visual capture remains at the signed-out gate because its JWT is expired.
+- [x] Trace the Tourist mutation causing the malformed JSON response to overlapping automatic live-GPS uploads from duplicate watcher registrations.
+- [x] Repair the affected response path by stabilizing the GPS watcher on the authenticated user ID and allowing only one location mutation to be in flight at a time.
+- [x] Add a regression test and validate the repaired Tourist mutation with 78 passing tests and a production build.
+- [x] Identify the current portal-shell issue: the desktop sidebar was fixed outside the content flow while the workspace used a compensating left offset.
+- [x] Make the desktop sidebar and main workspace clean sibling columns with a shared top alignment.
+- [x] Validate the corrected geometry with a signed-in desktop shell check, a signed-in phone shell check, a dedicated sibling-column regression, 79 passing tests, and a production build.
+- [x] Make the mobile three-bar control smoothly slide the portal sidebar in and out, including a dimming backdrop, accessible expanded state, close action, and reduced-motion support.
+- [x] Make the Tourist portal notification control move to the active safety-signals section.
+- [x] Add interaction coverage and mobile validation for the sidebar and notification controls; signed-in desktop/phone checks, 80 tests, and a production build passed.
+- [x] Move the SOS approval notification bar above the Tourist greeting and location-link control.
+- [x] Preserve the notification acknowledgement action and responsive layout after reordering.
+- [x] Add ordering coverage and validate the updated Tourist workspace with a focused hierarchy regression, 80 passing tests, a production build, and authenticated shared-shell review; the available browser session is an Authority account rather than the Tourist account.
+- [x] Inspect and preserve the existing responsive mobile sidebar while extending the E-FIR reporting flow.
+- [x] Add validated media selection, local preview, removal, and permission-safe live camera photo capture to incident reports.
+- [x] Connect submitted evidence to the existing protected incident report and storage workflow without automatic uploads.
+- [x] Add regression coverage and responsive validation for evidence, camera fallback, and E-FIR submission; focused evidence tests, 82 total tests, and the production build passed.
+- [x] Verify the existing desktop sidebar remains unchanged at 1440px and 1024px.
+- [x] Verify the existing mobile hamburger, overlay, slide-out drawer, and close controls at 768px, 480px, and 375px.
+- [x] Report the supplied responsive sidebar requirement status without redesigning the dashboard.
+- [x] Audit the shared sidebar to confirm the mobile drawer reuses the exact desktop sidebar content and styling.
+- [x] Confirm no missing close, overlay, animation, or mobile navigation-close behavior requires a desktop change.
+- [x] Re-verify the supplied desktop and mobile breakpoints for the shared sidebar; 82 automated tests passed, alongside the current 1440px, 1024px, 768px, 480px, and 375px responsive captures.
+- [x] Inspect the current Tourist map to identify its placeholder behavior and reuse the configured Google Maps proxy.
+- [x] Replace only the map behavior with real browser GPS, interactive Google Maps, a live user marker, coordinates, accuracy, and current-location control.
+- [x] Add reverse-geocoded address updates, permission/unavailable/timeout/map-error states, and optional controlled GPS tracking.
+- [x] Preserve live safety location updates, existing dashboard visuals, and the fixed overlay mobile sidebar.
+- [x] Add regression coverage and responsive validation for real GPS-map behavior and the unchanged mobile drawer.
+- [x] Reproduce the reported Tourist map API loading failure and capture the Maps proxy or browser-console cause.
+- [x] Repair the live map API integration without restoring static or hardcoded location fallbacks.
+- [x] Add regression coverage for the repaired API loading path and revalidate the responsive Tourist workspace.
+- [x] Capture the live interactive-map failure with browser diagnostics and distinguish script, authorization, and map-render causes.
+- [x] Repair the actual interactive map initialization path while preserving GPS-only coordinates and no static fallback.
+- [x] Superseded by user request: confirm real map pan, zoom, marker, and live-location updates in the browser, then add regression coverage.
+- [x] Capture and resolve the screenshot-confirmed Google Maps initialization error that occurs despite a live GPS signal.
+- [x] Superseded by user request: verify that the published live-GPS dashboard renders Google map controls and the real marker rather than the retry panel.
+- [x] Restore the previously validated Tourist static-map presentation without changing GPS safety sharing, SOS, or Authority workflows.
+- [x] Add static-map regression coverage and validate the restored Tourist workspace at desktop and phone widths.
+- [x] Remove the visible Motion control from the shared Tourist and Authority portal header without disabling reduced-motion support.
+- [x] Add regression coverage and validate the cleaned portal header at desktop and phone widths.
+- [x] Make mobile Tourist sidebar selections open the related content as an overlay above the current front page without reflowing it.
+- [x] Add regression coverage and validate the Tourist overlay navigation at phone and desktop widths.
+- [x] Reinspect the mobile drawer against the supplied fixed-overlay requirements and correct any layering or reflow defect.
+- [x] Verify the single shared drawer at 375px and 480px, including hamburger, slide-in, backdrop, close control, and unchanged desktop sidebar.
+- [x] Identify the Amplitude remote-configuration and aborted HTTP request source in the published client: the hosting layer injects its own Amplitude key after SafeVoyage loads, while application source has no Amplitude client.
+- [x] Externally managed by the hosting provider: application code cannot disable or repair the injected Amplitude bootstrap without a platform telemetry configuration change.
+- [x] Verification deferred to the hosting provider after its telemetry configuration is corrected; the user has been directed to platform support.
+- [x] Add optional E-FIR image and video selection with client-side validation, local previews, and removal controls.
+- [x] Store submitted E-FIR media through protected S3-backed evidence storage and retain the existing no-media submission path.
+- [x] Add regression coverage and validate the responsive E-FIR evidence workflow.
+- [x] Diagnose the Authority dashboard map-loading failure, including real location data and Maps loader diagnostics.
+- [x] Repair the Authority map and explicit no-signal state without changing Tourist map components or behavior.
+- [x] Add regression coverage and confirm the Tourist static-map workflow remains isolated and unchanged.
+- [x] Identify the specific Tourist tRPC mutation producing the reported network failure and capture its request/server cause: the automatic `tourist.location` GPS persistence request lost transport connectivity alongside concurrent read refreshes, then later succeeded without a server exception.
+- [x] Repair the mutation path and ensure a temporary network failure does not disrupt the Tourist dashboard: retry one transient background GPS persistence failure, preserve the one-in-flight guard, retain the live map, and present an inline sharing-recovery state rather than a raw mutation error.
+- [x] Add regression coverage and validate the repaired authenticated mutation flow with focused recovery coverage, 94 passing tests across 33 files, a production build, and a rendered portal check; the available visual session is an Authority account, while diagnostic evidence came from the authenticated Tourist request.
+- [x] Audit the current protected Tourist personal-details fields, blockchain identifier, and photo/ID-proof upload contracts.
+- [x] Restrict the personal-details form and view to the requested identity, medical, and emergency-contact fields, while keeping the blockchain ID separate.
+- [x] Add secure mandatory photo and ID-proof selection/upload behavior without weakening access control, using private S3 metadata records and server-side validation for one selected Aadhaar card, PAN card, or passport.
+- [x] Add regression coverage and validate the streamlined personal-details workflow: 96 tests across 33 files pass, the production build succeeds, and the available preview session confirms the unaffected Authority portal renders normally.
+- [x] Audit the existing feasible-route preview, static-map relay, Authority zone data, and offline location cache.
+- [x] Render a static start-to-destination route map with visible red/restricted zones and an explicit safest-route selection.
+- [x] Preserve the last verified live location and route map for offline viewing, with clear freshness and connectivity status.
+- [x] Add regression coverage and validate the enhanced route preview without affecting GPS, SOS, reporting, or Authority monitoring: 99 tests across 34 files pass, the production build succeeds, and the route-enabled static-map relay returns a valid 1280×840 PNG. The available preview session remains an Authority account, so its portal shell was the only protected view available for visual review.
+- [x] Audit the Authority monitoring-map component, live-tourist data, user-defined zones, and managed Google Maps loader.
+- [x] Restore an Authority-only interactive map with pan, zoom, live tourist markers, and colored user-defined zone circles. The managed live canvas is the primary view; a same-origin resilient map image with focus, pan, zoom, traveler markers, and color-coded zone overlays remains available during a temporary canvas-script failure.
+- [x] Preserve the Tourist static map and all existing Authority monitoring, SOS, dispatch, and responsive workflows.
+- [x] Add regression coverage and validate interactive Authority map behavior plus Tourist map isolation: 104 tests across 35 files pass, the production build succeeds, and a direct map-overlay request returned a valid 1280×840 PNG containing a traveler marker and red-zone circle.
+- [x] Audit all existing visual tokens, page surfaces, navigation, cards, maps, forms, dialogs, alerts, and responsive states against the requested cream–sage–teal–deep-green visual hierarchy.
+- [x] Establish a shared premium light-first colour, typography, depth, and interactive-state system without changing application behavior, APIs, routing, or data flow.
+- [x] Apply the cohesive visual system to the homepage, authentication and registration, Tourist portal, Authority portal, maps, SOS surfaces, profile, forms, dialogs, navigation, empty/error/loading states, and mobile overlay drawer.
+- [x] Preserve safety semantics with labels and icons while replacing unrelated interface colors with accessible palette-consistent states.
+- [x] Add visual/regression coverage and validate desktop, tablet, and mobile presentation plus the full functional test suite and production build: 107 tests across 36 files pass, the production build succeeds, and the Authority workspace was reviewed at 1280px and 375px.
+- [x] Audit the current shared design tokens and component overrides against the specified cream #F5F0E6, sage #A9B9A5, dark green #1E3A34, teal #367A6F, terracotta #C87863, gold #C9A24A, and SOS-only red #D64545 palette.
+- [x] Apply the exact connected colour hierarchy across page backgrounds, navigation, cards, maps, controls, forms, dialogs, floating panels, and responsive mobile surfaces without changing behavior.
+- [x] Reserve red exclusively for SOS, critical emergency actions, and immediate emergency status while retaining legible non-emergency warning and zone semantics through labels and icons.
+- [x] Add palette-contract regression coverage and validate the exact visual system at desktop and mobile widths alongside the full test suite and production build: focused palette checks pass, 107 tests across 36 files pass, the production build succeeds, and Authority workspace reviews at 1280px and 375px confirm the responsive treatment.
+- [x] Audit the existing homepage and portal palette usage to identify repetitive green treatments and establish targeted navy/coral contrast surfaces.
+- [x] Add navy #243B5A as a visible information, Authority, data, map-control, and statistics surface; add coral #E07A5F as a sparing non-emergency travel/highlight accent.
+- [x] Create an editorial homepage rhythm with asymmetric and overlapping cards, navy information surfaces, coral icon accents, sage feature sections, dark-green CTA/footer blocks, and restrained geometric decoration.
+- [x] Differentiate portal information surfaces with navy data/Authority panels, teal interaction/location surfaces, coral highlights, and gold special indicators without changing existing workflows.
+- [x] Preserve green as the brand identity and red #D64545 exclusively for SOS and critical emergencies; add regression coverage and validate responsive rendering plus functional test/build results: focused landing/palette tests pass, 111 tests across 36 files pass, the production build succeeds, and Authority workspace reviews at desktop and 375px confirm the responsive treatment.

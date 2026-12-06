@@ -1,0 +1,5 @@
+# Authority Interactive Map Validation
+
+The Authority command screen renders with live-signal and active-zone data. In the sandbox preview on 24 August 2026, the managed Google Maps script did not expose its constructors, so the map correctly displayed its explicit retry state instead of fabricating a map or position. The new map code provides pan, wheel zoom, visual zoom controls, fullscreen controls, all live-tourist markers, color-coded user-defined zones, focus, and show-all controls whenever the managed map loads.
+
+The loader now removes a stale failed script before an explicit retry, allowing a new managed request rather than reusing a broken element. Focused loader and Authority-map tests pass. A direct same-origin static-map request containing a live-tourist marker and red-zone circle returned HTTP 200 as a valid 1280×840 PNG, visually confirming the map tiles and overlays. The sandbox screenshot still reaches the resilient control layer before its image paint; deployed-domain validation will verify the final browser paint and managed live canvas.
